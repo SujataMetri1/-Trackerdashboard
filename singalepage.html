@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+  <h2>Expense Tracker Dashboard</h2>
+  <div>
+    <strong id="balance">Balance: ₹0</strong>
+    <button onclick="toggleTheme()">🌙</button>
+  </div>
+</header>
+
+
+<div class="container">
+
+<form id="expenseForm">
+  <div>
+    <input type="text" id="title" placeholder="Title">
+    <div class="error" id="titleError"></div>
+  </div>
+  <div>
+    <input type="number" id="amount" placeholder="Amount">
+    <div class="error" id="amountError"></div>
+  </div>
+  <select id="category">
+    <option>Food</option>
+    <option>Travel</option>
+    <option>Bills</option>
+    <option>Shopping</option>
+    <option>Others</option>
+  </select>
+  <input type="date" id="date">
+  <button type="submit">Add</button>
+</form>
+
+
+<div class="filters">
+  <button class="active" onclick="setFilter('All')">All</button>
+  <button onclick="setFilter('Food')">Food</button>
+  <button onclick="setFilter('Travel')">Travel</button>
+  <button onclick="setFilter('Bills')">Bills</button>
+  <button onclick="setFilter('Shopping')">Shopping</button>
+  <button onclick="setFilter('Others')">Others</button>
+  <button onclick="setFilter('Month')">This Month</button>
+  <button onclick="setFilter('Week')">Last 7 Days</button>
+</div>
+
+
+<div class="expense-list" id="expenseList"></div>
+
+
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
