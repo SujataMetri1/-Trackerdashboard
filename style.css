@@ -1,41 +1,53 @@
-
+:root {
+  --bg:#f4f6f9;
+  --card:#ffffff;
+  --text:#222;
+  --primary:hsl(29, 75%, 59%);
+  --shadow:0 4px 12px rgba(0,0,0,0.08);
+}
 
 body.dark {
   --bg:#1e1e2f;
   --card:#2a2a3d;
   --text:#f1f1f1;
-  --primary:#6366f1;
+  --primary:hsl(263, 85%, 67%);
 }
 
 body {
-  margin:0;
+  margin:20px;
   font-family:Segoe UI, sans-serif;
   background:var(--bg);
   color:var(--text);
-  transition:0.3s;
+  
 }
+
 header {
   display:flex;
   justify-content:space-between;
   align-items:center;
-  padding:20px;
-  background:rgb(0, 217, 255);
-  color:black;
+  padding:25px;
+  background:rgb(161, 47, 255);
+  color:white;
 }
-button{
-    cursor: pointer;
+
+button {
+  cursor:pointer;
 }
+
 .container {
   padding:20px;
   max-width:1100px;
   margin:auto;
 }
+
+
 form {
   display:grid;
   grid-template-columns:1fr 120px 150px 150px 120px;
-  gap:10px;
+  gap:25px;
   margin-bottom:20px;
 }
+
 form input, form select {
   padding:8px;
   border-radius:6px;
@@ -51,13 +63,13 @@ form button {
 
 .error {
   color:red;
-  font-size:12px;
+  font-size:16px;
 }
 
 
 .filters {
   display:flex;
-  gap:10px;
+  gap:45px;
   flex-wrap:wrap;
   margin-bottom:20px;
 }
@@ -70,16 +82,47 @@ form button {
 }
 
 .filters button.active {
-  background:black;
+  background:#dc2626;
   color:white;
 }
+
+
 .expense-list {
   display:grid;
   gap:15px;
+}
 
+.card {
+  background:var(--card);
+  padding:15px;
+  border-radius:12px;
+  box-shadow:var(--shadow);
+  transition:0.2s;
+}
+
+.card:hover {
+  transform:translateY(-3px);
 }
 
 
 
+.food {background:#16a34a;}
+.travel {background:#0284c7;}
+.bills {background:#dc2626;}
+.shopping {background:#9333ea;}
+.others {background:#f59e0b;}
+
+.card-actions {
+  margin-top:10px;
+  display:flex;
+  gap:10px;
+}
 
 
+.stats {
+  margin-top:30px;
+  padding:15px;
+  background:var(--card);
+  border-radius:12px;
+  box-shadow:var(--shadow);
+}
